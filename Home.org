@@ -17,3 +17,6 @@
 [[https://gophers.slack.com/?redir=%2Fmessages%2Fgeneral%2F][gophers]]
 [[https://slack.k8s.io/][k8s]]
 [[https://slack.cncf.io/][cncf]]
+
+* Women In DevOps 
+[[https://www.linkedin.com/company/womenindevops/][Women in Devops]]
